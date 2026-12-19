@@ -43,8 +43,6 @@ Outside of code, I work as a **part-time Project and Social Media Manager at Hal
 
 ## My Featured Projects
 
-> 💼 = paid, real-client work
-
 | Project | What it does | Stack | Links |
 |:---|:---|:---|:---|
 | **🎬 Halal Shoot** | Marketing website for Halal Shoot, a Shariah-compliant video production studio in Feni and Dhaka, Bangladesh. Five statically prerendered pages: a hero with a background showreel, services with studio-rental pricing and lightbox galleries, a 60-video portfolio with category filters, search and a thumbnail-first player, plus About and Contact. Visitors become leads through WhatsApp, where the project brief form composes and opens a ready-to-send message. Includes full SEO (metadata, Open Graph image, sitemap, JSON-LD) and a responsive layout from 320px to 1920px. | Next.js 16 · React 19 · TypeScript · Tailwind v4 · shadcn/ui · Base UI | [🔗 Live](https://halalshoot.vercel.app/) · [💻 Code](https://github.com/mhbsaim04/halalshoot) |
